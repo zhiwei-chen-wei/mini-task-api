@@ -138,4 +138,3 @@ Content-Type: application/json
 ```
 https://suzu-api.onrender.com
 ```
-

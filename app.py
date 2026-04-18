@@ -13,7 +13,7 @@ app = Flask(__name__)
 SECRET_KEY      = os.getenv("SECRET_KEY", "fallback_secret_for_dev_only")
 APP_USERNAME    = os.getenv("APP_USERNAME", "student")
 APP_PASSWORD    = os.getenv("APP_PASSWORD", "1234")
-EXTERNAL_API_URL = os.getenv("EXTERNAL_API_URL", "https://your-friend-api.example.com/tasks")
+EXTERNAL_API_URL = os.getenv("EXTERNAL_API_URL", "https://suzu-api.onrender.com/tasks")
 
 # ========== In-memory storage ==========
 USERS = {APP_USERNAME: APP_PASSWORD}
