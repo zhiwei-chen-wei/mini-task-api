@@ -136,7 +136,6 @@ Content-Type: application/json
 ## URL ของระบบที่ Deploy แล้ว
 
 ```
-https://your-group-api.onrender.com
+https://suzu-api.onrender.com
 ```
 
-> แก้ไข URL นี้หลังจาก Deploy จริง
