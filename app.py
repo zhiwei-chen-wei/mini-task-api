@@ -51,7 +51,16 @@ def require_token(f):
     return decorated
 
 
-# ========== 3.1 POST /login ==========
+# ========== Root ==========
+@app.route("/", methods=["GET"])
+def index():
+    return jsonify({
+        "message": "Welcome to the Suzu API!",
+        "status": "success"
+    })
+
+
+
 @app.route("/login", methods=["POST"])
 def login():
     data = request.get_json()
